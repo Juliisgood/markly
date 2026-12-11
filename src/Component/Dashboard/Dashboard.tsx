@@ -57,10 +57,11 @@ const Dashboard = () => {
                 <p>No projects yet. Create your first project.</p>
             )}
 
-            {projects.map((data) => (
-                <Card key={data.id} project={data} onClick={() => handleOpenProject(data.id)} />
-            ))}
-
+            <div className="Das-Card">
+                {projects.map((data) => (
+                    <Card key={data.id} project={data} onClick={() => handleOpenProject(data.id)} />
+                ))}
+            </div>
         </div>
 
     )

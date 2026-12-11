@@ -10,7 +10,8 @@ const Navbar = ({onCreateProject} : Props) => {
     return (
         <div className="Navbar">
             <div className="Navbar-Logo">
-                <h1>Markly</h1>
+                <h2>Markly</h2>
+                <p>A Powerful markdown editor</p>
             </div>
             <div className="Navbar-Links" >
                 <button onClick={onCreateProject} >New project</button>
