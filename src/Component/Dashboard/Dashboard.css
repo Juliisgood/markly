@@ -1,0 +1,12 @@
+.Dashboard{
+    padding: 50px !important;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(200px, 16rem), 1fr));
+}
+
+.Dashboard-Card{
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px !important;
+    font-family: sans-serif;
+    cursor: pointer;
+}

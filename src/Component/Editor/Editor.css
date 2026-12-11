@@ -1,0 +1,16 @@
+.Editor{
+    height: 100vh;
+    display: flex;
+}
+
+.Mark-Editor{
+    height: 100% !important;
+    background-color: black !important;
+    width: 50%;
+}
+
+.Show-Editor{
+    width: 50%;
+    white-space: pre-wrap;
+}
+

@@ -1,0 +1,23 @@
+.Navbar{
+    background-color: rgb(24, 24, 24);
+    display: flex;
+    padding: 10px !important;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-family: sans-serif;
+}
+
+.Navbar-Links{
+    display: flex;
+    gap:10px;
+}
+
+.Navbar-Links a{
+    /* color: white; */
+    padding: 10px 20px !important;
+    border-radius: 10px;
+    text-decoration: none;
+    font-family: sans-serif;
+    background-color: white;
+}
