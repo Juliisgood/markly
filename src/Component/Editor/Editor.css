@@ -1,16 +1,56 @@
 .Editor{
-    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.Editor-Nav{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px !important;
+    background-color: whitesmoke;
+}
+
+.Editor-Nav input{
+    height: 34px;
+    border-radius: 10px;
+    border: none;
+    padding: 15px !important;
+    font-family: sans-serif;
+    font-size: 16px;
+}
+
+.Editor-Nav button{
+    padding: 8px !important;
+    background-color: rgb(29, 29, 29);
+    border: none;
+    cursor: pointer;
+    color: white;
+    border-radius: 10px;
+}
+
+.Editor-MarkDown{
     display: flex;
 }
 
+.MarkdownEditor {
+    width: 50%;
+    
+}
+
 .Mark-Editor{
-    height: 100% !important;
-    background-color: black !important;
-    width: 50%;
+height: 100vh !important;
 }
 
-.Show-Editor{
-    width: 50%;
-    white-space: pre-wrap;
+
+.MarkdownPreview{
+    margin: 50px !important;
+    padding: 50px !important;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px !important;
 }
 
+.preview p,
+.preview li {
+  white-space: pre-wrap;
+}
