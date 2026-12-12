@@ -1,0 +1,104 @@
+.FloatingToolbar {
+    position: fixed;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    gap: 3px;
+
+    padding: 7px;
+    background: #242424;
+    color: white;
+
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+.FloatingToolbar > button {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.FloatingToolbar > button:hover {
+    background: #444;
+}
+
+.Toolbar-Divider {
+    width: 1px;
+    height: 22px;
+    background: #555;
+    margin: 0 4px;
+}
+
+.Toolbar-Popup {
+    position: absolute;
+    top: calc(100% + 9px);
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    min-width: 190px;
+    padding: 12px;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 9px;
+
+    background: white;
+    color: #222;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+.Toolbar-Popup p {
+    margin: 0 0 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.Toolbar-Palette {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.Toolbar-Swatch {
+    width: 25px;
+    height: 25px;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.Toolbar-Swatch:hover {
+    outline: 2px solid #6157d9;
+    outline-offset: 2px;
+}
+
+.Toolbar-Sizes {
+    display: flex;
+    gap: 5px;
+}
+
+.Toolbar-Sizes button {
+    padding: 6px 8px;
+    border: none;
+    border-radius: 5px;
+    background: #f0f0f0;
+    color: #222;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.Toolbar-Sizes button:hover {
+    background: #dedbff;
+}

@@ -15,6 +15,7 @@ import {
 import BackgroundPicker from "./BackgroundPicker";
 import './FloatingToolbar.css'
 import { useState } from "react";
+import TextColorPicker from "./TextColorPicker";
 
 
 interface Props {
@@ -50,36 +51,52 @@ const FloatingToolbar = ({ position, onFormat, onClose }: Props) => {
                 <Underline size={17} />
             </button>
             <button title="Inline code" onClick={() => applyFormat('code')}>
-                <Code size={17}/>
+                <Code size={17} />
             </button>
 
             <div className="Toolbar-Devider" />
             <button title="Text color" onClick={() => setActivePanel(activePanel === 'color' ? null : 'color')}>
-                <Palette size={17}/>
+                <Palette size={17} />
             </button>
 
             <button title="Background color" onClick={() => setActivePanel(activePanel === "background" ? null : 'background')}>
-                <Highlighter size={17}/>
+                <Highlighter size={17} />
             </button>
 
             <button title="Text size" onClick={() => setActivePanel(activePanel === 'size' ? null : 'size')}>
-                <Type size={17}/>
+                <Type size={17} />
             </button>
 
             <button title="Close" onClick={onClose}>
-                <X size={16}/>
+                <X size={16} />
             </button>
 
-            {activePanel === 'background' && (
+            {activePanel === 'color' && (
                 <div className="Toolbar-Popup">
-                    <p>background color</p>
-                    <BackgroundPicker onSelect={(value) => applyFormat('background', value)} />
+                    <p>Text color</p>
+                    <TextColorPicker
+                        onSelect={(value) => applyFormat("color", value)}
+                    />
                 </div>
             )}
 
             {activePanel === 'background' && (
-                <div>
+                <div className="Toolbar-Popup">
+                    <p>Background color</p>
+                    <BackgroundPicker
+                        onSelect={(value) => applyFormat("background", value)}
+                    />
+                </div>
+            )}
 
+              {activePanel === 'size' && (
+                <div className="Toolbar-Popup">
+                    <p>Text Size</p>
+                    <div className="Toolbar-Sizes">
+                        {['small', 'medium', 'large', 'huge'].map((size) => (
+                            <button key={size} onClick={() => applyFormat("size", size)}>{size}</button>
+                        ))}
+                    </div>
                 </div>
             )}
 
