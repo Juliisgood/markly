@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 import './Editor.css'
 import MarkdownEditor from "./MarkdownEditor";
 import MarkdownPreview from "./MarkdownPreview";
-
+import type { FormatAction } from "./Toolbar/formatTypes";
 import { getOneProject, updateProject } from "../../Service/ProjectService";
 import { useNavigate, useSearchParams } from "react-router";
 
@@ -92,8 +92,72 @@ const Editor = () => {
         navigate('/')
     }
 
-    if(!isReady){
+    if (!isReady) {
         return <p>Loading project....</p>;
+    }
+
+    function handleFormat(
+        start: number,
+        end: number,
+        format: FormatAction,
+        value?: string
+    ) {
+        const selectedText = content.slice(start, end)
+
+        if (!selectedText) return;
+
+        let formattedText = selectedText
+
+
+        switch (format) {
+
+            case "bold":
+                formattedText = `**${selectedText}**`;
+                break;
+
+            case "italic":
+                formattedText = `*${selectedText}*`;
+                break;
+
+            case "strik":
+                formattedText = `~~${selectedText}~~`;
+                break;
+
+            case "underline":
+                formattedText =
+                    `<span class="markly-underline-on">${selectedText}</span>`;
+                break;
+
+            case "code":
+                formattedText = `\`${selectedText}\``;
+                break;
+
+            case "color":
+                if (!["black", "red", "orange", "green", "blue", "purple"].includes(value || "")) return;
+
+                formattedText =
+                    `<span class="markly-color-${value}">${selectedText}</span>`;
+                break;
+
+            case "background":
+                if (!["yellow", "pink", "green", "blue", "gray"].includes(value || "")) return;
+
+                formattedText =
+                    `<span class="markly-bg-${value}">${selectedText}</span>`;
+                break;
+
+            case "size":
+                if (!["small", "medium", "large", "huge"].includes(value || "")) return;
+
+                formattedText =
+                    `<span class="markly-size-${value}">${selectedText}</span>`;
+                break;
+        }
+
+        const updatedContent = content.slice(0, start) + formattedText + content.slice(end)
+
+        setContent(updatedContent);
+
     }
 
     return (
@@ -104,8 +168,8 @@ const Editor = () => {
                 <p>{saveStatus}</p>
             </div>
             <div className="Editor-MarkDown">
-                <MarkdownEditor  content={content} onChange={setContent}/>
-                <MarkdownPreview content={content}/>
+                <MarkdownEditor content={content} onChange={setContent} />
+                <MarkdownPreview content={content} onFormat={handleFormat} />
             </div>
         </div>
     )

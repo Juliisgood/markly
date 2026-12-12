@@ -57,6 +57,74 @@
     line-height: 1.5;
 }
 
+/* Text colors */
+.MarkdownPreview .markly-color-black {
+    color: #111827;
+}
+
+.MarkdownPreview .markly-color-red {
+    color: #dc2626;
+}
+
+.MarkdownPreview .markly-color-orange {
+    color: #ea580c;
+}
+
+.MarkdownPreview .markly-color-green {
+    color: #16a34a;
+}
+
+.MarkdownPreview .markly-color-blue {
+    color: #2563eb;
+}
+
+.MarkdownPreview .markly-color-purple {
+    color: #9333ea;
+}
+
+/* Background colors */
+.MarkdownPreview .markly-bg-yellow {
+    background-color: #fef08a;
+}
+
+.MarkdownPreview .markly-bg-pink {
+    background-color: #fbcfe8;
+}
+
+.MarkdownPreview .markly-bg-green {
+    background-color: #bbf7d0;
+}
+
+.MarkdownPreview .markly-bg-blue {
+    background-color: #bfdbfe;
+}
+
+.MarkdownPreview .markly-bg-gray {
+    background-color: #e5e7eb;
+}
+
+/* Font sizes */
+.MarkdownPreview .markly-size-small {
+    font-size: 0.85em;
+}
+
+.MarkdownPreview .markly-size-medium {
+    font-size: 1em;
+}
+
+.MarkdownPreview .markly-size-large {
+    font-size: 1.3em;
+}
+
+.MarkdownPreview .markly-size-huge {
+    font-size: 1.6em;
+}
+
+/* Underline */
+.MarkdownPreview .markly-underline-on {
+    text-decoration: underline;
+}
+
 @media (max-width: 500px) {
 
 

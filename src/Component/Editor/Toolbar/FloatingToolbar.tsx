@@ -54,7 +54,7 @@ const FloatingToolbar = ({ position, onFormat, onClose }: Props) => {
                 <Code size={17} />
             </button>
 
-            <div className="Toolbar-Devider" />
+            <div className="Toolbar-Divider" />
             <button title="Text color" onClick={() => setActivePanel(activePanel === 'color' ? null : 'color')}>
                 <Palette size={17} />
             </button>

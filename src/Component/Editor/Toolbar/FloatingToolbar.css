@@ -7,10 +7,10 @@
     gap: 3px;
 
     padding: 7px;
-    background: #242424;
-    color: white;
+    background: #ffffff;
+    color: rgb(0, 0, 0);
 
-    border-radius: 10px;
+    border-radius: 6px;
     box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
 }
 
@@ -25,12 +25,14 @@
     border: none;
     border-radius: 6px;
     background: transparent;
-    color: white;
+    color: rgb(0, 0, 0);
     cursor: pointer;
+    padding: 10px !important;
+    margin: 3px !important;
 }
 
 .FloatingToolbar > button:hover {
-    background: #444;
+    background: #e0e0e0;
 }
 
 .Toolbar-Divider {
@@ -63,12 +65,15 @@
     margin: 0 0 12px;
     font-size: 12px;
     font-weight: 600;
+    padding: 10px !important;
 }
 
 .Toolbar-Palette {
     display: flex;
     flex-wrap: wrap;
     gap: 9px;
+    padding: 10px !important;
+    
 }
 
 .Toolbar-Swatch {

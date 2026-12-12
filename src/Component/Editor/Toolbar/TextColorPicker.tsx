@@ -15,7 +15,7 @@ const TextColorPicker = ({onSelect}: Props) => {
     return(
         <div className="Toolbar-Palette">
             {colors.map((color) => (
-                <button key={color.value} type="button" title={color.name} aria-label={`Text color ${color.name}`} className="Toolbar-Switch" style={{backgroundColor:color.hex}} onClick={() => onSelect(color.value)} />
+                <button key={color.value} type="button" title={color.name} aria-label={`Text color ${color.name}`} className="Toolbar-Swatch" style={{backgroundColor:color.hex}} onClick={() => onSelect(color.value)} />
             ))}
         </div>
     )
