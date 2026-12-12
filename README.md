@@ -1,5 +1,7 @@
 # Markly
 
+![Screenshot](./screenshot.png)
+
 Markly is a markdown editor with live preview in the browser and fucnnality to save project locally.
 
 Try it [here](https://markly.defaultcompny0.workers.dev/).
