@@ -218,7 +218,7 @@ const MarkdownPreview = ({ content, onFormat }: Props) => {
         const processedStart = Math.min(anchorPostion, focusPostion)
         const processedEnd = Math.max(anchorPostion, focusPostion)
 
-        const originalRange = mapRange
+        // const originalRange = mapRange
 
     }
 
