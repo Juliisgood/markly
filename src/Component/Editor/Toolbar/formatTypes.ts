@@ -1,1 +1,0 @@
-export type FormatAction = 'bold' | 'italic' | 'underline' | 'strik' | 'code' | 'color' | 'background' | 'size'

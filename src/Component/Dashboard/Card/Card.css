@@ -5,7 +5,7 @@
 .Card{
     background-color: #fff !important;
     border: none;
-    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    /* box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; */
     padding: 20px !important;
     text-align: start;
     font-family: sans-serif;
@@ -15,10 +15,11 @@
     justify-content: space-between;
     gap: 50px;
     border-radius: 10px !important;
+    outline: 2px grey solid;
 }
 
 .Card-Child:hover {
-    outline: 1px rgb(199, 199, 199) solid;
+    outline: none;
 }
 
 .Card-Bottom{
@@ -30,9 +31,10 @@
 .Card-Bottom button{
     padding: 6px !important;
     cursor: pointer;
-    background-color: red;
+    background-color: rgb(255, 84, 84);
     border: none;
     color: white;
+    border-radius: 100px;
 }
 
 

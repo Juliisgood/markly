@@ -13,8 +13,10 @@
     padding: 10px !important;
     border: none;
     cursor: pointer;
-    background-color: white;
+    background-color: rgb(103, 77, 255);
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border-radius: 10px;
+    color: white;
 }
 
 .Starter button:hover{

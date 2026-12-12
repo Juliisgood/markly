@@ -75,7 +75,7 @@ const Dashboard = () => {
 
             {!loading && !error && projects.length === 0 && (
                 <div className="Starter">
-                    <p >No projects yet. Create your first project.</p>
+                    <p >Create your first project, KID.</p>
                      <button onClick={handleCreateProject} >New project</button>
                 </div>
 
