@@ -12,14 +12,18 @@
   "dependencies": {
     "@codemirror/lang-markdown": "^6.5.3",
     "@codemirror/language-data": "^6.5.2",
+    "@coreator/remark-wysiwyg-breaks": "^1.1.0",
     "@uiw/react-codemirror": "^4.25.14",
     "dexie": "^4.4.7",
     "dexie-react-hooks": "^4.4.0",
+    "diff": "^9.0.0",
     "lucide-react": "^1.89.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
     "react-router": "^7.18.7",
+    "rehype-raw": "^7.0.0",
+    "rehype-sanitize": "^6.0.0",
     "remark-breaks": "^4.0.0",
     "remark-gfm": "^4.0.1"
   },

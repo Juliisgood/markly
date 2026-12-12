@@ -11,7 +11,7 @@ const Navbar = ({onCreateProject} : Props) => {
         <div className="Navbar">
             <div className="Navbar-Logo">
                 <h2>Markly</h2>
-                <p>A Powerful markdown editor</p>
+                <p>Markdown editor</p>
             </div>
             <div className="Navbar-Links" >
                 <button onClick={onCreateProject} >New project</button>

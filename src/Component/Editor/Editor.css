@@ -1,9 +1,9 @@
-.Editor{
+.Editor {
     display: flex;
     flex-direction: column;
 }
 
-.Editor-Nav{
+.Editor-Nav {
     display: flex;
     gap: 10px;
     justify-content: center;
@@ -13,7 +13,7 @@
 }
 
 
-.Editor-Nav input{
+.Editor-Nav input {
     height: 34px;
     border-radius: 10px;
     border: none;
@@ -22,7 +22,7 @@
     font-size: 16px;
 }
 
-.Editor-Nav button{
+.Editor-Nav button {
     padding: 8px !important;
     background-color: rgb(29, 29, 29);
     border: none;
@@ -31,27 +31,62 @@
     border-radius: 10px;
 }
 
-.Editor-MarkDown{
+.Editor-MarkDown {
     display: flex;
+    font-family: sans-serif;
 }
 
 .MarkdownEditor {
     width: 50%;
-    
+
 }
 
-.Mark-Editor{
-height: 100vh !important;
+.Mark-Editor {
+    height: 100vh !important;
 }
 
 
-.MarkdownPreview{
+.MarkdownPreview {
     margin: 50px !important;
     padding: 50px !important;
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px !important;
 }
 
-.preview p,
-.preview li {
-  white-space: pre-wrap;
+.MarkdownPreview p,
+.MarkdownPreview li {
+    line-height: 1.5;
+}
+
+@media (max-width: 500px) {
+
+
+    .Editor-MarkDown {
+        flex-direction: column;
+    }
+
+
+    .MarkdownEditor {
+        width: 100%;
+
+    }
+
+    .Editor-Nav input{
+        max-width: 100px;
+    }
+
+    .Editor-Nav button{
+        content: home  ;
+    }
+
+
+    .MarkdownPreview {
+        margin: 10px !important;
+        padding: 20px !important;
+        box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px !important;
+        width: 100% !important;
+    }
+
+    .Mark-Editor {
+        height: 50vh !important;
+    }
 }

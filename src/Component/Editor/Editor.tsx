@@ -58,7 +58,7 @@ const Editor = () => {
     useEffect(() => {
         if (!isReady || !projectId) return;
 
-        setSaveStutus('Do not turn off, Saving...')
+        setSaveStutus('Saving...')
 
         const Timer = window.setTimeout(async () => {
             try {
@@ -68,10 +68,10 @@ const Editor = () => {
                     content
                 );
 
-                setSaveStutus("Saved, Happy now?")
+                setSaveStutus("Saved")
             } catch (error) {
                 console.error(error);
-                setSaveStutus("Fail to save, But why?")
+                setSaveStutus("Fail to save")
             }
         }, 700)
 

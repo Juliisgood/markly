@@ -14,8 +14,28 @@
     flex-direction: column;
     justify-content: space-between;
     gap: 50px;
+    border-radius: 10px !important;
 }
 
 .Card-Child:hover {
     outline: 1px rgb(199, 199, 199) solid;
+}
+
+.Card-Bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Card-Bottom button{
+    padding: 6px !important;
+    cursor: pointer;
+    background-color: red;
+    border: none;
+    color: white;
+}
+
+
+.Card-Bottom button:hover{
+    outline: 2px rgb(255, 30, 30) solid;
 }
